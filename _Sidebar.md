@@ -7,4 +7,4 @@
       + [Zip Archive](Zip Archive Handler)
       + [RAML File](RAML File Handler)
   + [Custom Specification](Custom Specification)
-+ [JUnit Test @ClassRule](JUnit Test Classrule)
++ [JUnit Test Rule](JUnit Test Rule)
