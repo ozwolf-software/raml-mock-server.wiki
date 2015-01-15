@@ -3,7 +3,7 @@ If your RAML specification exists on the file path you can create a specificatio
 ## Example Usage
 
 ```java
-RamlSpecification specification = new ClassPathSpecification("my-service", "apispecs/apispecs.yml");
+RamlSpecification specification = new FilePathSpecification("my-service", "target/specifications/other-service/apispecs.yml");
 ```
 
 ## Example Unit Test
