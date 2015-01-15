@@ -4,7 +4,8 @@
   + [File Path Specification](File Path Specifications)
   + [Remote Specification](Remote Path Specifications)
     + **Handlers**
-      + [Zip Archive](Zip Archive Handler)
-      + [RAML File](RAML File Handler)
+      + [Zip Archive Handler](Zip Archive Handler)
+      + [RAML File Handler](RAML File Handler)
+      + [Custom Resource Handler](Custom Resource Handler)
   + [Custom Specification](Custom Specification)
 + [JUnit Test Rule](JUnit Test Rule)
