@@ -1,5 +1,3 @@
-# Class Path RAML Specifications
-
 If your RAML specification exists within your own classpath (either in your own resources or a provided dependency resource), you can choose to load that specification directly for testing purposes using the `ClassPathSpecification` implementation.
 
 ## Example Usage
