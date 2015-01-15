@@ -5,5 +5,5 @@ It will throw exceptions if there is a problem with the target directory or the 
 ## Example Usage
 
 ```java
-ZipArchiveHandler handler = ZipArchiveHandler.handler("target/specifications/remote-service", "apispecs.raml");
+RamlResourceHandler handler = ZipArchiveHandler.handler("target/specifications/remote-service", "apispecs.raml");
 ```
