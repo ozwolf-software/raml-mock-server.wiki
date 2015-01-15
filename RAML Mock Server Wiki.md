@@ -1,5 +1,3 @@
-# RAML Mock Server Wiki
-
 ## Description
 
 The RAML Mock Server is designed to bring together the mock server functionality of the [MockServer](https://github.com/jamesdbloom/mockserver/) with the specification tooling of the [RAML Specification](https://github.com/raml-org/raml-spec).
