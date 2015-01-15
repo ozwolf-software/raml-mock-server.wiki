@@ -1,0 +1,3 @@
+The type of remote resource may not fit the specifications of the `RamlFileHandler` or `ZipArchiveHandler`, so it is possible to implement your own instance of the `RamlResourceHandler` interface.
+
+The expectation of the interface is that the `File` passed in will be a reference to the downloaded resource from a provided URL while the returned `File` instance should reference a local RAML specification file.
